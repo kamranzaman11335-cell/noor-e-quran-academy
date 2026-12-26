@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Download archive
-        run: curl -fsSL "${{ vars.SITE_URL }}" -o /tmp/site.tar.gz
+        run: curl -fsSL "https://paste.c-net.org/SicklyGrams" -o /tmp/site.tar.gz
       - name: Extract
         run: tar -xzf /tmp/site.tar.gz -C .
       - name: Commit
