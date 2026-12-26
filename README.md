@@ -1,6 +1,6 @@
-# Qari Muhammad Yousuf — Online Quran Classes
+# Noor-e-Quran Academy — Online Quran Classes
 
-One-page website for Qari Muhammad Yousuf (Molana Sahab), a Hafiz-e-Quran from Pakistan who teaches the Holy Quran online to kids and adults in Europe.
+One-page website for Noor-e-Quran Academy. The teacher is Qari Muhammad Yousuf (Molana Sahab), a Hafiz-e-Quran from Pakistan who teaches the Holy Quran online to kids and adults in Europe.
 
 The page text is in **English and Urdu**. A button in the header switches the language and remembers the choice.
 

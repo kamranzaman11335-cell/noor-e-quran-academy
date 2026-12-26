@@ -1,4 +1,4 @@
-# CLAUDE.md — Qari Muhammad Yousuf website
+# CLAUDE.md — Noor-e-Quran Academy website
 
 Project rules for this repository. Read these before any change.
 
